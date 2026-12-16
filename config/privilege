@@ -1,6 +1,7 @@
 {
-    "defaults":
-    {
+    "defaults": {
         "run-as": "root"
-    }
+    },
+    "username": "pyrunner",
+    "groupname": "pyrunner"
 }

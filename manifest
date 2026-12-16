@@ -1,13 +1,13 @@
-appname               = com.hwx.pyrunner
+appname               = pyrunner
 version               = 1.2.1
 display_name          = Python 编辑器
 desc                  = 飞牛 fnOS Python 脚本编辑器与运行器，支持语法高亮、xterm.js 交互式终端、独立 Shell、深色模式、虚拟环境管理、pip 包及 requirements.txt 一键安装（默认清华 PyPI 镜像）。
 platform              = all
 source                = thirdparty
-maintainer            = weixin9
+maintainer            = 中微子
 maintainer_url        = https://github.com/weixin9/fnos-pyrunner
-distributor           = weixin9
+distributor           = 中微子
 distributor_url       = https://github.com/weixin9/fnos-pyrunner
 desktop_uidir         = ui
-desktop_applaunchname = com.hwx.pyrunner.Application
+desktop_applaunchname = pyrunner.Application
 changelog             = v1.2.1：支持自动识别目录内 requirements.txt 并一键安装依赖；升级为基于 xterm.js 的实时交互式 PTY 终端并支持新建独立 Shell；全面支持深色模式与主题切换；全新设计 Python 编辑器应用图标。

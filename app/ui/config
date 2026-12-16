@@ -1,6 +1,6 @@
 {
     ".url": {
-        "com.hwx.pyrunner.Application": {
+        "pyrunner.Application": {
             "title": "Python 编辑器",
             "icon": "images/icon_{0}.png",
             "type": "iframe",

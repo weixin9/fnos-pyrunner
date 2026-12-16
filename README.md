@@ -40,7 +40,7 @@
 ### 方式 B：命令行安装
 
 ```bash
-appcenter-cli install-fpk com.hwx.pyrunner_v1.2.1_all.fpk
+appcenter-cli install-fpk pyrunner_v1.2.1_all.fpk
 ```
 
 ### 方式 C：源码自行打包 / 开发调试
@@ -48,7 +48,7 @@ appcenter-cli install-fpk com.hwx.pyrunner_v1.2.1_all.fpk
 本地或 NAS 端安装官方 `fnpack` 工具后，在项目根目录执行：
 
 ```bash
-# 打包生成 com.hwx.pyrunner.fpk
+# 打包生成 pyrunner.fpk
 fnpack build
 
 # 或在 NAS 上免打包本地调试安装
@@ -107,10 +107,10 @@ pyrunner/
 
 ```bash
 # 查看应用运行日志
-cat /var/apps/com.hwx.pyrunner/var/info.log
+cat /var/apps/pyrunner/var/info.log
 
 # 查看应用服务状态
-appcenter-cli status com.hwx.pyrunner
+appcenter-cli status pyrunner
 ```
 
 ---
